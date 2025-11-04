@@ -143,7 +143,7 @@ with st.expander("🛒 Wildcats Marketplace - CIT-U Student Platform"):
         st.metric("Type", "School Project")
         st.metric("Team Size", "5 members")
         st.metric("Duration", "1 semester")
-        green_progress(0.75,"75%")
+        green_progress(0.5,"50%")
         st.markdown("  ")
 
 with st.expander("🎮 Project WOU - 2D RPG Game"):

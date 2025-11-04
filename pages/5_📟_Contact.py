@@ -95,4 +95,4 @@ with st.expander("📚 Can you help me with [subject]?"):
 with st.expander("💭 Do you do freelance work?"):
     st.write("Not yet! I'm still building my skills and portfolio. But maybe in the future once I'm more confident!")
 
-st.markdown('<p class="footer-text">© 2025 Amiel Joshua Penaflor</p>', unsafe_allow_html=True)
+st.markdown('<p class="footer-text">© 2025 Amiel Joshua Penaflor | CS365</p>', unsafe_allow_html=True)
