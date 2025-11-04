@@ -1,0 +1,12 @@
+echo ".venv/" > .gitignore
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore
+```
+
+Or manually create `.gitignore` with this content:
+```
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
